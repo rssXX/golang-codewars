@@ -1,4 +1,4 @@
-package q3_max_consecutive_ones
+package q3
 
 func FindMaxConsecutiveOnes(nums []int) int {
 	result, max := 0, 0
